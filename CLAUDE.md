@@ -458,6 +458,16 @@ dar de baja y migrar a nombre de Mirta.
 
 NO migrar nunca: servicios/tarjetas de los Padres (Mirta y Alfredo).
 
+### Pruebas gratis y suscripciones a vigilar
+
+Cada prueba gratis tiene un aviso en el calendario antes de pasar a pago. Se sacan de
+esta lista cuando se cancelan o cuando Eduardo confirma que las mantiene.
+
+| Qué | Hasta | Después | Aviso |
+|---|---|---|---|
+| Spotify Audiolibros+ (agregado el 01/12/2026) | 04/03/2027 gratis | +$4.499/mes más impuestos, MC 9618 | 01/03/2027 |
+| Spotify: dos Premium Individual (Eduardo y Romina) | — | Comparar con Premium Duo | — |
+
 ---
 
 ## Personas clave externas
