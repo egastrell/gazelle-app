@@ -84,11 +84,18 @@ sobra a fin de mes no existe.
 
 ### El monto crece por etapas, no de golpe
 
-| Etapa | Monto | Condición |
-|---|---:|---|
-| Hoy | **$80.000** | La baja de los débitos de Mirta — estructural |
-| Después | **$160.000** | Llamadas hechas **y** dos ciclos sin delivery |
-| Ya aplicado | **+$260.000** | Giro de Alimentación bajado de $210.000 a $150.000 |
+| Etapa | % del neto | Con el sueldo de nov 2026 | Condición |
+|---|---:|---:|---|
+| Hoy | **1,5%** | ~$83.000 | La baja de los débitos de Mirta — estructural |
+| Después | **3%** | ~$166.000 | Llamadas hechas **y** dos ciclos sin delivery |
+| Si se cancela Zurich | **+5,4%** | +~$301.659 | Lo que deja de debitarse va entero al aporte |
+| Ya aplicado | — | **+$260.000** | Giro de Alimentación bajado de $210.000 a $150.000 |
+
+**Desde el 01/12/2026 el aporte es un % del neto, no un monto fijo.** Se calcula
+sobre el sueldo acreditado en la cuenta sueldo (`PS-ACRED. DE HABERES BNA`), igual
+que el diezmo. Un monto fijo pierde valor todos los meses con la inflación; un %
+acompaña cada aumento de sueldo sin tener que decidirlo de nuevo. Con el sueldo de
+noviembre ($5.541.455,02), el 1,5% son ~$83.000: el mismo esfuerzo que los $80.000.
 
 **Por qué no arranca en $160.000:** la baja de Mirta ($78.757) es estructural —dos
 llamadas y desaparece—, pero el corte de delivery ($82.730) es conductual y depende
@@ -164,6 +171,10 @@ Circuito del diezmo (mensual):
 - Romina Ziegler — adicional MC BNA y Visa Galicia
 - Felipe Gastrell — hijo mayor
 - Federico Gastrell — hijo menor (rugby Club GEI)
+
+Auto: **Peugeot Partner HDI 2017 diésel**, la única desde noviembre 2026 (el Chevrolet
+Corsa Classic ya no es de la familia: no hay seguro, VTV ni patente del Corsa que
+seguir). **Megacable: dado de baja**, no esperar ni reclamar facturas.
 
 EXCLUIDOS SIEMPRE: SEGOVIA MIRTA ELENA y GASTRELL ALFREDO EDUARDO (padres de
 Eduardo). Sus transacciones aparecen en los mismos resúmenes pero NUNCA deben
