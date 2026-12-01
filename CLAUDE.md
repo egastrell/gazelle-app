@@ -10,5 +10,5 @@ Para cualquier sesión de Claude que abra este repo:
   o de Drive, ni ningún dato personal o financiero.
 - Las reglas y los números viven en un documento privado del dueño, no acá. Si hace falta
   un número, se le pide a él; no se reconstruye desde el historial de este repo.
-- El código anterior quedó en el tag `archivo-2026-12-01` y en el historial de git, solo
-  como referencia.
+- El código anterior quedó en el historial de git (último commit de la app: `038a9e7`),
+  solo como referencia.
